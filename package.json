@@ -26,8 +26,8 @@
   },
   "homepage": "https://github.com/blakegearin/github-custom-global-navigation#readme",
   "devDependencies": {
-    "eslint": "^8.52.0",
-    "eslint-plugin-userscripts": "^0.4.0",
+    "eslint": "^10.16.0",
+    "eslint-plugin-userscripts": "^0.5.6",
     "husky": "^8.0.3"
   }
 }
